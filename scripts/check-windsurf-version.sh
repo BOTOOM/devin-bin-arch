@@ -13,7 +13,7 @@ CHANGELOG_FILE="$TEMP_DIR/changelog.html"
 curl -fsSL "$CHANGELOG_URL" -o "$CHANGELOG_FILE"
 
 mapfile -t CANDIDATES < <(
-    grep -oE 'https://windsurf-stable\.codeiumdata\.com/linux-x64-deb/stable/[a-f0-9]+/Devin-linux-x64-[0-9]+\.[0-9]+\.[0-9]+\.deb' "$CHANGELOG_FILE" \
+    grep -oE 'https://windsurf-stable\.codeiumdata\.com/linux-x64-deb/stable/[a-f0-9]+(-[a-f0-9]+)*/Devin-linux-x64-[0-9]+\.[0-9]+\.[0-9]+\.deb' "$CHANGELOG_FILE" \
         | sed 's/&amp;/\&/g' \
         | awk -F'Devin-linux-x64-|[.]deb' '{ print $2 " " $0 }' \
         | sort -Vru
