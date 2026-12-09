@@ -2,7 +2,7 @@
 
 pkgbase=devin-desktop-bin
 pkgname=(devin-desktop-bin{,-electron-latest})
-pkgver=3.16.16
+pkgver=3.17.16
 pkgrel=1
 arch=('x86_64')
 url="https://devin.ai/download"
@@ -23,9 +23,9 @@ optdepends=('glib2: Move to trash functionality'
             'vulkan-driver')
 options=('!strip')
 makedepends=(tar sed desktop-file-utils binutils)
-source=("https://windsurf-stable.codeiumdata.com/linux-x64-deb/stable/37875ab7ce1e905092aec1eeb40198d22417fee3-7b0d0aa80610ce183564bd66dae8cdc3/Devin-linux-x64-3.16.16.deb"
+source=("https://windsurf-stable.codeiumdata.com/linux-x64-deb/stable/fd34b432f577cc995a45a16b9f07301b287dc589-85bd78dac1e79767c875ecd73340fe2a/Devin-linux-x64-3.17.16.deb"
 		"https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.sh")
-sha256sums=('a202db39490023126a274a749f0e7a0452b0d502bb72b0ce978ac265fe5fb5e9'
+sha256sums=('a3f3d4aec9b84b73e7185448cea68d5f4163552652809b661b50bc07b1157cc2'
             '5da1525b5fe804b9192c05e1cbf8d751d852e3717fb2787c7ffe98fd5d93e8c1')
 build() {
 	# Read the bundled runtime's version without executing the upstream binary.
